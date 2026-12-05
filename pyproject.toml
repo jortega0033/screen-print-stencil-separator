@@ -1,0 +1,7 @@
+[project]
+name = "screen-print-stencil-separator"
+description = "Ink and stencil planning for independent screen printers"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
